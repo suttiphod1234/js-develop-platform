@@ -1,0 +1,35 @@
+coverage:
+  status:
+    project:
+      default:
+        target: 40%
+        threshold: 5%
+        base: auto
+    patch:
+      default:
+        target: 50%
+        threshold: 10%
+
+comment:
+  layout: "reach,diff,flags,files,footer"
+  behavior: default
+  require_changes: false
+
+flags:
+  backend:
+    paths:
+      - apps/backend/src/
+    carryforward: true
+  frontend:
+    paths:
+      - apps/frontend/
+    carryforward: true
+
+ignore:
+  - "**/__tests__/**"
+  - "**/*.test.ts"
+  - "**/*.test.tsx"
+  - "**/node_modules/**"
+  - "**/.next/**"
+  - "**/dist/**"
+  - "**/coverage/**"
